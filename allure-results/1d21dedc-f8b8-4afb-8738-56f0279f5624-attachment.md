@@ -1,0 +1,283 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: AccessbilityTesting\Accessbility.spec.ts >> Scanning specific section
+- Location: tests\AccessbilityTesting\Accessbility.spec.ts:24:5
+
+# Error details
+
+```
+Error: frame.evaluate: Error: No elements found for include in page Context
+    at validateContext (eval at evaluate (:370:30), <anonymous>:23863:15)
+    at new Context (eval at evaluate (:370:30), <anonymous>:23844:7)
+    at Object._getFrameContexts (eval at evaluate (:370:30), <anonymous>:23885:22)
+    at eval (eval at evaluate (:370:30), <anonymous>:5:27)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f12e1]:
+  - banner [ref=f12e2]:
+    - generic [ref=f12e3]:
+      - link "Accessibility Test Practice home" [ref=f12e4] [cursor=pointer]:
+        - /url: "#"
+        - generic [aria-hidden] [ref=f12e5]: 
+        - text: a11y
+        - generic [ref=f12e6]: practice
+      - navigation "Main navigation" [ref=f12e7]:
+        - list [ref=f12e8]:
+          - listitem [ref=f12e9]:
+            - link "Login" [ref=f12e10] [cursor=pointer]:
+              - /url: "#section-login"
+          - listitem [ref=f12e11]:
+            - link "Register" [ref=f12e12] [cursor=pointer]:
+              - /url: "#section-register"
+          - listitem [ref=f12e13]:
+            - link "Profile" [ref=f12e14] [cursor=pointer]:
+              - /url: "#section-profile"
+          - listitem [ref=f12e15]:
+            - link "Ad" [ref=f12e16] [cursor=pointer]:
+              - /url: "#section-ad"
+          - listitem [ref=f12e17]:
+            - generic "User avatar placeholder" [ref=f12e18]: JD
+  - main [ref=f12e19]:
+    - region "Dashboard summary" [ref=f12e20]:
+      - generic [ref=f12e21]:
+        - generic [ref=f12e22]:
+          - generic [ref=f12e24]: 
+          - generic [ref=f12e25]:
+            - heading "Total Pages" [level=4] [ref=f12e26]
+            - paragraph [ref=f12e27]: "12"
+        - generic [ref=f12e28]:
+          - generic [ref=f12e30]: 
+          - generic [ref=f12e31]:
+            - heading "Issues Found" [level=4] [ref=f12e32]
+            - paragraph [ref=f12e33]: 9 · axe-core
+        - generic [ref=f12e34]:
+          - generic [ref=f12e36]: 
+          - generic [ref=f12e37]:
+            - heading "Compliant" [level=4] [ref=f12e38]
+            - paragraph [ref=f12e39]: 73%
+        - generic [ref=f12e40]:
+          - generic [ref=f12e42]: 
+          - generic [ref=f12e43]:
+            - heading "Playwright" [level=4] [ref=f12e44]
+            - paragraph [ref=f12e45]: v1.48 · ready
+    - region [ref=f12e47]:
+      - generic [ref=f12e48]:
+        - heading "Login 4 issues" [level=2] [ref=f12e49]:
+          - generic [aria-hidden] [ref=f12e50]: 
+          - text: Login
+          - generic [ref=f12e51]: 4 issues
+        - generic [ref=f12e52]: violations
+      - generic [ref=f12e53]:
+        - generic [ref=f12e54]:
+          - textbox "Enter your email address" [ref=f12e55]
+          - generic [ref=f12e56]: We'll never share your email.
+          - generic [ref=f12e57]:
+            - generic [aria-hidden] [ref=f12e58]: 
+            - text: This hint has low contrast.
+          - text: no labellow contrast
+        - generic [ref=f12e59]:
+          - textbox "Enter your password" [ref=f12e60]
+          - text: no label
+        - generic [ref=f12e61]:
+          - button "Sign In" [ref=f12e62] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f12e63]: 
+            - text: Sign In
+          - button [ref=f12e64] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f12e65]: "?"
+          - generic [ref=f12e66]: Empty button — no accessible name
+          - generic [ref=f12e67]: empty btn
+        - generic [ref=f12e68]:
+          - generic [aria-hidden] [ref=f12e69]: 
+          - text: This div has
+          - code [ref=f12e70]: aria-invalid="true"
+          - text: (invalid on non-interactive element)
+        - generic [ref=f12e71]:
+          - link "Forgot password? (low contrast)" [ref=f12e72] [cursor=pointer]:
+            - /url: "#"
+          - text: low contrast
+      - generic [ref=f12e73]:
+        - strong [ref=f12e74]: "⛔ Violations:"
+        - text: missing labels for email & password, empty button, duplicate ID, invalid ARIA, low contrast text.
+    - generic [ref=f12e75]:
+      - region [ref=f12e76]:
+        - generic [ref=f12e77]:
+          - heading "Register 5 issues" [level=2] [ref=f12e78]:
+            - generic [aria-hidden] [ref=f12e79]: 
+            - text: Register
+            - generic [ref=f12e80]: 5 issues
+          - generic [ref=f12e81]: violations
+        - generic [ref=f12e82]:
+          - generic [ref=f12e83]:
+            - textbox "Full name" [ref=f12e84]
+            - text: no label
+          - generic [ref=f12e85]:
+            - textbox "Choose a username" [ref=f12e86]
+            - text: no label
+          - generic [ref=f12e87]:
+            - generic [ref=f12e88]: Email address
+            - textbox "Email address" [ref=f12e89]:
+              - /placeholder: you@example.com
+          - generic [ref=f12e90]:
+            - textbox "Create a password" [ref=f12e91]
+            - text: no label
+          - generic [ref=f12e92]:
+            - button "Create Account" [ref=f12e93] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f12e94]: 
+              - text: Create Account
+            - button [ref=f12e95] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f12e96]: 
+            - generic [ref=f12e97]: Icon button — no accessible name
+            - generic [ref=f12e98]: empty btn
+          - generic [ref=f12e99]:
+            - generic [aria-hidden] [ref=f12e100]: 
+            - text: This uses
+            - code [ref=f12e101]: aria-labelledby="non-existent-id"
+            - text: (invalid reference)
+          - paragraph [ref=f12e102]: By registering you agree to our terms. (low contrast)
+          - text: low contrast
+        - generic [ref=f12e103]:
+          - strong [ref=f12e104]: "⛔ Violations:"
+          - text: missing labels (name, username, password), duplicate ID, empty icon button, invalid ARIA, low contrast.
+      - region [ref=f12e105]:
+        - generic [ref=f12e106]:
+          - heading "Avatar Preview 1 issue" [level=2] [ref=f12e107]:
+            - generic [aria-hidden] [ref=f12e108]: 
+            - text: Avatar Preview
+            - generic [ref=f12e109]: 1 issue
+          - generic [ref=f12e110]: violations
+        - generic [ref=f12e111]:
+          - generic [ref=f12e113]:
+            - paragraph [ref=f12e114]: Jane Doe
+            - paragraph [ref=f12e115]: jane@example.com
+          - paragraph [ref=f12e116]:
+            - generic [aria-hidden] [ref=f12e117]: 
+            - text: Verified member (low contrast)
+          - link [ref=f12e118] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=f12e119]: Empty link — no accessible name
+          - generic [ref=f12e120]: missing alt
+          - generic [ref=f12e121]: low contrast
+        - generic [ref=f12e122]:
+          - strong [ref=f12e123]: "⛔ Violations:"
+          - text: image missing
+          - code [ref=f12e124]: alt
+          - text: ", empty link, low contrast text."
+    - region [ref=f12e126]:
+      - generic [ref=f12e127]:
+        - heading "User Profile 4 issues" [level=2] [ref=f12e128]:
+          - generic [aria-hidden] [ref=f12e129]: 
+          - text: User Profile
+          - generic [ref=f12e130]: 4 issues
+        - generic [ref=f12e131]: violations
+      - generic [ref=f12e132]:
+        - generic [ref=f12e134]:
+          - heading "Alex Rivera" [level=3] [ref=f12e135]
+          - paragraph [ref=f12e136]: Product Designer · alex.r@company.co
+          - generic [ref=f12e137]:
+            - generic [aria-hidden] [ref=f12e138]: 
+            - text: "Last active: 2 hours ago (low contrast)"
+          - text: low contrast
+        - generic [ref=f12e139]: missing alt
+      - generic [ref=f12e142]:
+        - code [ref=f12e143]: aria-valuenow
+        - text: on a div without
+        - code [ref=f12e144]: role
+        - text: (invalid)
+      - generic [ref=f12e145]:
+        - button "Edit Profile" [ref=f12e146] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f12e147]: 
+          - text: Edit Profile
+        - button [ref=f12e148] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f12e149]: 
+        - generic [ref=f12e150]: Empty button — no accessible name
+        - generic [ref=f12e151]: empty btn
+      - generic [ref=f12e152]:
+        - link "View activity log (low contrast)" [ref=f12e153] [cursor=pointer]:
+          - /url: "#"
+        - text: low contrast
+      - generic [ref=f12e154]:
+        - strong [ref=f12e155]: "⛔ Violations:"
+        - text: image missing
+        - code [ref=f12e156]: alt
+        - text: ", duplicate ID, invalid ARIA ("
+        - code [ref=f12e157]: aria-valuenow
+        - text: ), empty button, low contrast text.
+    - region "Advertisement" [ref=f12e158]:
+      - complementary "Sponsored content" [ref=f12e159]:
+        - generic [ref=f12e160]:
+          - generic [ref=f12e162]: 
+          - generic [ref=f12e163]:
+            - strong [ref=f12e164]: ✨ Accessibility Pro
+            - text: — Test your sites with axe-core & Playwright.
+            - generic [ref=f12e165]:
+              - text: Get 20% off with code
+              - strong [ref=f12e166]: A11Y20
+        - generic [ref=f12e167]: Sponsored
+      - paragraph [ref=f12e168]:
+        - generic [aria-hidden] [ref=f12e169]: 
+        - text: This banner is
+        - strong [ref=f12e170]: excluded
+        - text: from accessibility scans (advertisement).
+    - contentinfo [ref=f12e171]:
+      - generic [ref=f12e172]:
+        - text: © 2026
+        - strong [ref=f12e173]: a11y Practice
+        - text: · Built for Playwright Accessibility Testing (footer excluded from scans)
+      - generic [ref=f12e174]:
+        - link "Privacy" [ref=f12e175] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms" [ref=f12e176] [cursor=pointer]:
+          - /url: "#"
+        - link "Docs" [ref=f12e177] [cursor=pointer]:
+          - /url: "#"
+        - link [ref=f12e178] [cursor=pointer]:
+          - /url: "#"
+    - region "Accessibility violation summary" [ref=f12e179]:
+      - generic [ref=f12e180]:
+        - heading "Violations Quick Reference" [level=3] [ref=f12e181]:
+          - generic [aria-hidden] [ref=f12e182]: 
+          - text: Violations Quick Reference
+        - generic [ref=f12e183]:
+          - generic [ref=f12e184]:
+            - generic [ref=f12e185]: axe
+            - code [ref=f12e186]: image-alt
+            - text: — Avatar images missing alt
+          - generic [ref=f12e187]:
+            - generic [ref=f12e188]: axe
+            - code [ref=f12e189]: label
+            - text: — Login / Register missing labels
+          - generic [ref=f12e190]:
+            - generic [ref=f12e191]: axe
+            - code [ref=f12e192]: button-name
+            - text: — Empty & icon-only buttons
+          - generic [ref=f12e193]:
+            - generic [ref=f12e194]: axe
+            - code [ref=f12e195]: link-name
+            - text: — Empty link in profile
+          - generic [ref=f12e196]:
+            - generic [ref=f12e197]: axe
+            - code [ref=f12e198]: color-contrast
+            - text: — Low contrast text多处
+          - generic [ref=f12e199]:
+            - generic [ref=f12e200]: axe
+            - code [ref=f12e201]: duplicate-id
+            - text: — Duplicate ID attributes
+          - generic [ref=f12e202]:
+            - generic [ref=f12e203]: axe
+            - code [ref=f12e204]: aria-valid-attr
+            - text: — Invalid ARIA usage
+          - generic [ref=f12e205]:
+            - generic [ref=f12e206]: excluded
+            - text: Ad banner & footer are excluded from scans
+```

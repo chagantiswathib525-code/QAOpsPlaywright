@@ -1,0 +1,8 @@
+{
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjE0MGY2ZGYxZTI0ZTMzYTNlMzIwMjkiLCJ1c2VyRW1haWwiOiJjaHN3YXRoaWE0MDlAZ21haWwuY29tIiwidXNlck1vYmlsZSI6ODcyMzM0NTY3MSwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NjQ4MDE4OCwiZXhwIjoxODI4MDM3Nzg4fQ.LBa244tgxxU6hR8qBm40qB4AN1WgkbJ2byFozvs-vas',
+  userId: '6b140f6df1e24e33a3e32029',
+  message: 'Login Successfully'
+}
+****************************
+[ '6b141cbdf1e24e33a3e33d4b' ]
+Promise { <pending> }

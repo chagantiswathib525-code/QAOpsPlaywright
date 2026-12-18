@@ -1,0 +1,2 @@
+Promise { <pending> }
+https://rahulshettyacademy.com/client/#/dashboard/dash

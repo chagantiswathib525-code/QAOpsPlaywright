@@ -1,0 +1,26 @@
+[
+  {
+    customer_id: 23,
+    customer_group_id: 1,
+    store_id: 0,
+    language_id: 1,
+    firstname: 'Lolly',
+    lastname: 'pappu',
+    email: 'lolly1796646923114@gmail.com',
+    telephone: '9876545678',
+    fax: '',
+    password: 'c752ec346218be0709110127749128babc32bb50',
+    salt: 'U9GbJfrsr',
+    cart: null,
+    wishlist: null,
+    newsletter: 0,
+    address_id: 0,
+    custom_field: '',
+    ip: '::1',
+    status: 1,
+    safe: 0,
+    token: '',
+    code: '',
+    date_added: 2026-12-07T07:05:25.000Z
+  }
+]

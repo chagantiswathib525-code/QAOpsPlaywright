@@ -1,0 +1,12 @@
+{
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjE0MGY2ZGYxZTI0ZTMzYTNlMzIwMjkiLCJ1c2VyRW1haWwiOiJjaHN3YXRoaWE0MDlAZ21haWwuY29tIiwidXNlck1vYmlsZSI6ODcyMzM0NTY3MSwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NjQ3ODk4MiwiZXhwIjoxODI4MDM2NTgyfQ.oWQyc93JxgAryIbu9LzkocUiu4-Z2TUvwVZulgEhCk0',
+  userId: '6b140f6df1e24e33a3e32029',
+  message: 'Login Successfully'
+}
+Order Placed Successfully
+**********
+{
+  orders: [ '6b141807f1e24e33a3e33295' ],
+  productOrderId: [ '6960eac0c941646b7a8b3e68' ],
+  message: 'Order Placed Successfully'
+}

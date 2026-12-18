@@ -1,0 +1,2 @@
+A snapshot doesn't exist at F:\Pavan_PWDemo\tests\AccessbilityTesting\VisibilityTesting.spec.ts-snapshots\homepage-chromium-win32, writing actual.
+A snapshot doesn't exist at F:\Pavan_PWDemo\tests\AccessbilityTesting\VisibilityTesting.spec.ts-snapshots\logo-chromium-win32.png, writing actual.

@@ -1,0 +1,12 @@
+{
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjE0MGY2ZGYxZTI0ZTMzYTNlMzIwMjkiLCJ1c2VyRW1haWwiOiJjaHN3YXRoaWE0MDlAZ21haWwuY29tIiwidXNlck1vYmlsZSI6ODcyMzM0NTY3MSwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NjQ3Njg4NSwiZXhwIjoxODI4MDM0NDg1fQ.DM2ARXrXRymlDT_EIPkVIbdJ8dLCCwcg47dxKbbepks',
+  userId: '6b140f6df1e24e33a3e32029',
+  message: 'Login Successfully'
+}
+[Function: status]
+[Function: statusText]
+[Function: headers]
+[AsyncFunction: text]
+[Function: url]
+[Function: timing]
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjE0MGY2ZGYxZTI0ZTMzYTNlMzIwMjkiLCJ1c2VyRW1haWwiOiJjaHN3YXRoaWE0MDlAZ21haWwuY29tIiwidXNlck1vYmlsZSI6ODcyMzM0NTY3MSwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NjQ3Njg4NSwiZXhwIjoxODI4MDM0NDg1fQ.DM2ARXrXRymlDT_EIPkVIbdJ8dLCCwcg47dxKbbepks
