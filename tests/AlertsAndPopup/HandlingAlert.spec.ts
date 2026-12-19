@@ -58,6 +58,8 @@ test("Handling prompt alert", async ({page}) =>{
     const prompt_alert = page.getByRole('button', {name : 'Prompt'});
     prompt_alert.click()
     await page.waitForTimeout(3000);
+
+    //popup
 })
 
 })
